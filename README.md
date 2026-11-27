@@ -8,8 +8,6 @@ Over the past decade, I have led People functions through rapid growth—scaling
 * **Practical AI & People Analytics:** Building privacy-first LLM workflows, capability heatmaps, and data hygiene pipelines that reduce administrative bottlenecks while keeping human judgment central.
 * **Scalable Talent Frameworks:** Creating structured, repeatable approaches to performance calibration, succession planning, and organisational design that hold up under growth.
 
-Alongside permanent senior People leadership roles, I advise leadership teams on fractional People strategy and AI-enabled People Ops through **Kittern Hawthorne Advisory**.
-
 ---
 
 **Connect:** [LinkedIn](https://www.linkedin.com/in/joshblinstonjones/)
